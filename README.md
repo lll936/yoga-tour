@@ -57,4 +57,3 @@ yoga-tour/
 -----------------------------------------
 
 Живой сайт: https://lll936.github.io/yoga-tour/
-Репозиторий: https://github.com/lll936/yoga-tour
